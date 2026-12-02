@@ -17,9 +17,9 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently a research assistant mentored by [Dr. Yue Li](https://imyueli.github.io/) at [Xi'an Jiaotong-Liverpool University (XJTLU)](https://www.xjtlu.edu.cn/). I am interested in human-centered design for human cognition, specifically learning and creation, with a current focus on cultural heritage contexts.
+I am currently an independent researcher and looking for PhD positions. My research interest lies on Human-Computer Interaction, especially Human-centered AI, storytelling, and AI for creativity. 
 
-I was a Ph.D. student in the School of Computing and Information Systems (SCIS) at [Singapore Management University (SMU)](https://www.smu.edu.sg/), under the supervision of [Dr. Thivya Kandappu](https://www.thivyak.info/) and [Dr. Ma Dong](https://www.dongma.info/). I also worked closely with [Dr. Guohao Lan](https://guohao.netlify.app/). My research areas were Human-Computer Interaction (HCI) and Pervasive Sensing. However, I chose to withdraw from the PhD program because of some personal issues. 
+I was a research assistant mentored by [Dr. Yue Li](https://imyueli.github.io/) at [Xi'an Jiaotong-Liverpool University (XJTLU)](https://www.xjtlu.edu.cn/), where I conducted research about cultural heritage and AI creative tools. Before that, I was a Ph.D. student in the School of Computing and Information Systems (SCIS) at [Singapore Management University (SMU)](https://www.smu.edu.sg/), under the supervision of [Dr. Thivya Kandappu](https://www.thivyak.info/) and [Dr. Ma Dong](https://www.dongma.info/). I also worked closely with [Dr. Guohao Lan](https://guohao.netlify.app/). My research areas were Human-Computer Interaction (HCI) and Pervasive Sensing. However, I chose to withdraw from the PhD program because of some personal issues. 
 
 Prior to this, I earned my Master's degree from the University of Electronic Science and Technology of China (UESTC). During my studies, I focused on Computer Vision and Vision-Language Processing in the Intelligent Vision Information Processing (IVIP) Lab, under the guidance of [Prof. Hongliang Li](https://www.sice.uestc.edu.cn/info/1450/11693.htm).
 
