@@ -34,7 +34,7 @@ Especially small-theater Chinese musicals. Recent watchlist:
 
 ### Sports
 
-Except for running and swimming...
+Besides running and swimming,
 
 **Cycling** Although I am not a professional racer, I really like cycling in the city, which is super chill. My ride: Brompton C-Line 12.
 
